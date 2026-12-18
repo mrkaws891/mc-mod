@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "personaljournal",
+  "version": "${version}",
+  "name": "Personal Journal",
+  "description": "A private, client-side medieval journal. Open it from the inventory screen. Notes are stored only on your computer.",
+  "authors": ["Personal Journal"],
+  "license": "MIT",
+  "icon": "assets/personaljournal/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.personaljournal.PersonalJournalClient"]
+  },
+  "mixins": [
+    { "config": "personaljournal.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
